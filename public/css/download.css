@@ -1,0 +1,28 @@
+:root { color-scheme: light; --pine: #153d32; --wine: #9d3545; --gold: #d6a84e; }
+* { box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 22px;
+  display: grid;
+  place-items: center;
+  color: #263c33;
+  background: radial-gradient(ellipse at 50% 0%, #3b7658, transparent 55%), linear-gradient(145deg, #10382e, #1a4a38 52%, #102f2a);
+  font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+}
+.card { width: min(100%, 680px); padding: clamp(23px, 6vw, 42px); border: 1px solid #fff; border-radius: 26px; background: #fffdf8; box-shadow: 0 22px 65px rgb(0 0 0 / 22%); text-align: center; }
+.ornament { margin: 0 0 8px; color: #926a26; font-size: 18px; letter-spacing: .15em; }
+h1 { margin: 0; color: var(--pine); font-size: clamp(25px, 6vw, 38px); line-height: 1.4; }
+.intro { margin: 10px auto 19px; color: #627368; line-height: 1.75; }
+.photo-frame { margin: 0 auto; padding: 10px; border: 4px solid var(--gold); border-radius: 20px; background: repeating-linear-gradient(135deg, #fff9e9 0 10px, #f7e0df 10px 17px, #fff9e9 17px 27px); }
+.photo-frame img { display: block; width: 100%; max-height: 58vh; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 10px; background: #173f32; }
+.status { min-height: 28px; margin: 14px 0; color: var(--wine); font-size: 14px; line-height: 1.7; }
+.expiry { margin: 8px 0 14px; color: #657267; font-size: 13px; line-height: 1.6; }
+.button { display: inline-flex; min-height: 54px; align-items: center; justify-content: center; padding: 13px 24px; border: 0; border-radius: 999px; color: white; background: var(--pine); box-shadow: 0 4px 0 #0d2d25; font-size: 17px; font-weight: 800; text-decoration: none; cursor: pointer; }
+.button:hover { background: #225746; }
+.button:disabled { opacity: .45; cursor: not-allowed; }
+.button.secondary { margin-top: 10px; color: var(--pine); border: 1px solid #d9e4d9; background: #f3f7f0; box-shadow: none; }
+.transfer-progress { display: flex; align-items: center; gap: 10px; width: min(100%, 430px); margin: 14px auto; color: var(--pine); font-size: 13px; font-weight: 800; }
+.transfer-progress progress { width: 100%; height: 14px; accent-color: #225746; }
+.iphone-help { margin: 17px auto 0; padding: 12px 15px; border-radius: 13px; color: #7c5230; background: #fbf1da; font-size: 13px; line-height: 1.7; text-align: left; }
+.privacy { margin: 17px 0 0; color: #7b857c; font-size: 12px; line-height: 1.7; }

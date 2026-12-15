@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153d32">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="暖心補給站">
+  <meta name="referrer" content="no-referrer">
+  <title>下載你的聖誕合照</title>
+  <link rel="stylesheet" href="./css/download.css">
+</head>
+<body>
+  <main class="card">
+    <p class="ornament">✦　🎄　✦</p>
+    <h1>🎄 你的聖誕回憶來囉！🎄</h1>
+    <p class="intro">這是剛剛拍下的聖誕合照，可以分享或下載到手機。📸</p>
+    <div class="photo-frame"><img id="photo" alt="你的聖誕合照" hidden></div>
+    <p class="status" id="status" role="status" aria-live="polite">正在連線至活動 iPad…</p>
+    <p class="expiry" id="expiry"></p>
+    <div class="transfer-progress" id="transferProgress" hidden>
+      <progress id="progressBar" max="100" value="0"></progress>
+      <span id="progressText">0%</span>
+    </div>
+    <button class="button" id="downloadButton" type="button" disabled>📥 下載我的聖誕合照</button>
+    <button class="button secondary" id="retryButton" type="button" hidden>重新連線</button>
+    <p class="iphone-help" id="iphoneHelp" hidden>iPhone Safari 小提醒：如果下載按鈕無法直接儲存照片，可以長按照片，選擇「儲存到照片」。</p>
+    <p class="privacy">照片只暫存在 iPad 的本機瀏覽器儲存空間，拍攝 24 小時後失效。<br>照片透過加密的 WebRTC 點對點連線傳送，不會上傳至雲端。網路可能限制裝置間直接連線。</p>
+  </main>
+  <script type="module" src="./js/download.js"></script>
+</body>
+</html>

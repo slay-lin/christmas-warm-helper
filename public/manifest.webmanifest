@@ -1,0 +1,10 @@
+{
+  "name": "聖誕暖心補給站",
+  "short_name": "暖心補給站",
+  "lang": "zh-Hant",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#153d32",
+  "theme_color": "#153d32"
+}
