@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+!signaling-server/.env.example
+npm-debug.log*
+photos/
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.avif
+.DS_Store
+Thumbs.db
